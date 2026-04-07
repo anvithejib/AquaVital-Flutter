@@ -1,0 +1,91 @@
+﻿Analyzing aquavital...                                          
+
+warning - Unused import: '../models/streak_model.dart' - lib\agents\agent_orchestrator.dart:4:8 - unused_import
+warning - Unused import: '../models/reminder_model.dart' - lib\agents\agent_orchestrator.dart:5:8 - unused_import
+warning - Unused import: '../models/goal_model.dart' - lib\agents\agent_orchestrator.dart:6:8 - unused_import
+warning - The value of the local variable 'weekWaterLogs' isn't used - lib\agents\agent_orchestrator.dart:48:11 - unused_local_variable
+  error - The method '_calculateDailyWaterAverages' isn't defined for the type 'AgentOrchestrator' - lib\agents\agent_orchestrator.dart:147:30 - undefined_method
+warning - The declaration '_calculateDailyWaterAverage' isn't referenced - lib\agents\agent_orchestrator.dart:176:10 - unused_element
+warning - Unused import: '../models/streak_model.dart' - lib\agents\goal_agent.dart:2:8 - unused_import
+warning - Unused import: '../models/health_log_model.dart' - lib\agents\hydration_agent.dart:2:8 - unused_import
+   info - Unnecessary braces in a string interpolation - lib\agents\insight_agent.dart:121:56 - unnecessary_brace_in_string_interps
+  error - The name 'TimeOfDay' isn't a type, so it can't be used as a type argument - lib\agents\reminder_agent.dart:47:8 - non_type_as_type_argument
+  error - The method 'TimeOfDay' isn't defined for the type 'ReminderAgent' - lib\agents\reminder_agent.dart:57:13 - undefined_method
+  error - The values in a const list literal must be constants - lib\agents\reminder_agent.dart:57:13 - non_constant_list_element
+  error - The method 'TimeOfDay' isn't defined for the type 'ReminderAgent' - lib\agents\reminder_agent.dart:58:13 - undefined_method
+  error - The values in a const list literal must be constants - lib\agents\reminder_agent.dart:58:13 - non_constant_list_element
+  error - The method 'TimeOfDay' isn't defined for the type 'ReminderAgent' - lib\agents\reminder_agent.dart:59:13 - undefined_method
+  error - The values in a const list literal must be constants - lib\agents\reminder_agent.dart:59:13 - non_constant_list_element
+  error - The method 'TimeOfDay' isn't defined for the type 'ReminderAgent' - lib\agents\reminder_agent.dart:60:13 - undefined_method
+  error - The values in a const list literal must be constants - lib\agents\reminder_agent.dart:60:13 - non_constant_list_element
+  error - The method 'TimeOfDay' isn't defined for the type 'ReminderAgent' - lib\agents\reminder_agent.dart:64:13 - undefined_method
+  error - The values in a const list literal must be constants - lib\agents\reminder_agent.dart:64:13 - non_constant_list_element
+  error - The method 'TimeOfDay' isn't defined for the type 'ReminderAgent' - lib\agents\reminder_agent.dart:65:13 - undefined_method
+  error - The values in a const list literal must be constants - lib\agents\reminder_agent.dart:65:13 - non_constant_list_element
+  error - The method 'TimeOfDay' isn't defined for the type 'ReminderAgent' - lib\agents\reminder_agent.dart:69:13 - undefined_method
+  error - The values in a const list literal must be constants - lib\agents\reminder_agent.dart:69:13 - non_constant_list_element
+  error - The method 'TimeOfDay' isn't defined for the type 'ReminderAgent' - lib\agents\reminder_agent.dart:72:25 - undefined_method
+  error - The values in a const list literal must be constants - lib\agents\reminder_agent.dart:72:25 - non_constant_list_element
+  error - The name 'TimeOfDay' isn't a type, so it can't be used as a type argument - lib\agents\reminder_agent.dart:78:29 - non_type_as_type_argument
+  error - The method 'TimeOfDay' isn't defined for the type 'ReminderAgent' - lib\agents\reminder_agent.dart:85:28 - undefined_method
+   info - 'background' is deprecated and shouldn't be used. Use surface instead. This feature was deprecated after v3.18.0-0.1.pre - lib\core\theme.dart:16:11 - deprecated_member_use
+  error - The argument type 'CardTheme' can't be assigned to the parameter type 'CardThemeData?'.  - lib\core\theme.dart:32:20 - argument_type_not_assignable
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\core\theme.dart:35:37 - deprecated_member_use
+   info - 'background' is deprecated and shouldn't be used. Use surface instead. This feature was deprecated after v3.18.0-0.1.pre - lib\core\theme.dart:135:11 - deprecated_member_use
+  error - The argument type 'CardTheme' can't be assigned to the parameter type 'CardThemeData?'.  - lib\core\theme.dart:151:20 - argument_type_not_assignable
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\core\theme.dart:154:37 - deprecated_member_use
+  error - Undefined class 'TimeOfDay' - lib\models\reminder_model.dart:7:9 - undefined_class
+  error - The method 'TimeOfDay' isn't defined for the type 'ReminderModel' - lib\models\reminder_model.dart:46:13 - undefined_method
+  error - Undefined class 'TimeOfDay' - lib\models\reminder_model.dart:59:5 - undefined_class
+  error - The name 'TimeOfDay' isn't a class - lib\providers\app_provider.dart:130:19 - creation_with_non_type
+  error - The name 'TimeOfDay' isn't a class - lib\providers\app_provider.dart:139:19 - creation_with_non_type
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\analytics_screen.dart:137:40 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\analytics_screen.dart:157:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\analytics_screen.dart:200:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\analytics_screen.dart:201:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\analytics_screen.dart:229:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\analytics_screen.dart:256:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\analytics_screen.dart:324:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\analytics_screen.dart:395:38 - deprecated_member_use
+warning - The value of the field '_sleepController' isn't used - lib\screens\health_log_screen.dart:15:9 - unused_field
+   info - The variable name '_steps_controller' isn't a lowerCamelCase identifier - lib\screens\health_log_screen.dart:16:9 - non_constant_identifier_names
+   info - The variable name '_exercise_controller' isn't a lowerCamelCase identifier - lib\screens\health_log_screen.dart:17:9 - non_constant_identifier_names
+   info - The variable name '_weight_controller' isn't a lowerCamelCase identifier - lib\screens\health_log_screen.dart:18:9 - non_constant_identifier_names
+   info - The variable name '_notes_controller' isn't a lowerCamelCase identifier - lib\screens\health_log_screen.dart:19:9 - non_constant_identifier_names
+  error - Undefined name '_sleep_controller' - lib\screens\health_log_screen.dart:24:5 - undefined_identifier
+  error - Undefined name '_sleep_controller' - lib\screens\health_log_screen.dart:48:15 - undefined_identifier
+  error - Undefined name '_sleep_controller' - lib\screens\health_log_screen.dart:77:33 - undefined_identifier
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\health_log_screen.dart:219:33 - deprecated_member_use
+  error - Undefined name '_sleep_controller' - lib\screens\health_log_screen.dart:283:40 - undefined_identifier
+warning - Unused import: 'package:provider/provider.dart' - lib\screens\home_screen.dart:2:8 - unused_import
+warning - Unused import: '../providers/app_provider.dart' - lib\screens\home_screen.dart:4:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\insights_screen.dart:69:56 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\insights_screen.dart:73:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\insights_screen.dart:86:64 - deprecated_member_use
+   info - Use 'const' with the constructor to improve performance - lib\screens\insights_screen.dart:110:25 - prefer_const_constructors
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\insights_screen.dart:201:42 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\onboarding_screen.dart:141:33 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\screens\onboarding_screen.dart:211:25 - use_build_context_synchronously
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\settings_screen.dart:117:43 - deprecated_member_use
+   info - 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre - lib\screens\settings_screen.dart:308:13 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\splash_screen.dart:71:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\splash_screen.dart:95:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\water_tracker_screen.dart:185:38 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\water_tracker_screen.dart:193:42 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\water_tracker_screen.dart:241:44 - deprecated_member_use
+   info - Use 'const' for final variables initialized to a constant value - lib\services\notification_service.dart:50:5 - prefer_const_declarations
+  error - The named parameter 'uiLocalNotificationDateInterpretation' is required, but there's no corresponding argument - lib\services\notification_service.dart:88:26 - missing_required_argument
+  error - The getter 'cup_water' isn't defined for the type 'Icons' - lib\widgets\quick_add_buttons.dart:14:55 - undefined_getter
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\quick_add_buttons.dart:71:42 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\quick_add_buttons.dart:74:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\water_log_entry.dart:45:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\water_log_entry.dart:57:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\water_progress_card.dart:26:42 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\water_progress_card.dart:47:51 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\water_progress_card.dart:89:37 - deprecated_member_use
+  error - The getter 'target' isn't defined for the type 'Icons' - lib\widgets\water_progress_card.dart:94:29 - undefined_getter
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\water_progress_card.dart:99:37 - deprecated_member_use
+  error - The name 'TimeOfDay' isn't a class - test\model_test.dart:139:21 - creation_with_non_type
+  error - The name 'TimeOfDay' isn't a class - test\model_test.dart:154:21 - creation_with_non_type
+  error - The name 'MyApp' isn't a class - test\widget_test.dart:16:35 - creation_with_non_type
+

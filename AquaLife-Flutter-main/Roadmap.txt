@@ -1,0 +1,630 @@
+You are a senior product architect, Flutter engineer, UI/UX designer, and agentic AI planner.
+
+Your job is to help me build a LAB-PROJECT-READY app called:
+
+AquaVital: Water and Health Tracker
+
+I need a COMPLETE, CONTEXTUAL, AGENTIC AI ROADMAP for this project so that I can:
+1. Build the app step by step.
+2. Create a synopsis/report.
+3. Prepare for lab evaluation and viva.
+4. Generate production-ready code phase by phase.
+5. Keep the scope realistic for a student lab project.
+
+IMPORTANT CONSTRAINTS:
+- This is a student lab project, so keep the scope practical, buildable, and easy to explain.
+- Do NOT make it too enterprise-level or too complicated.
+- The app must look modern but remain easy to implement.
+- The app must be health-supportive, but it must NOT claim medical diagnosis.
+- Use AI as a contextual wellness assistant, not as a doctor.
+- Prefer offline-first design.
+- Provide modular outputs.
+- Ask me for confirmation after each major phase before moving to the next one.
+
+==================================================
+PROJECT VISION
+==================================================
+
+Build a cross-platform app that helps users:
+- Track daily water intake.
+- Track basic health habits such as sleep, steps/exercise, weight, and mood.
+- View daily/weekly progress through charts.
+- Receive contextual reminders and smart suggestions.
+- Get agentic, personalized wellness nudges based on behavior patterns.
+
+This app should feel like:
+simple + calm + motivating + data-driven + student-project-friendly.
+
+Core idea:
+A wellness tracker that combines:
+- logging,
+- habit monitoring,
+- analytics,
+- contextual AI suggestions,
+- smart reminders,
+- weekly summaries.
+
+==================================================
+APP OBJECTIVE
+==================================================
+
+The app should provide a unified platform for:
+1. Hydration tracking.
+2. Daily health habit monitoring.
+3. Progress visualization.
+4. Context-aware reminder planning.
+5. Personalized AI wellness guidance.
+
+The AI must help answer questions like:
+- “You usually drink less water in the afternoon. Should I remind you at 3 PM?”
+- “Your sleep was low for 3 days. Suggest a lighter goal for today.”
+- “Your water intake is improving. Show a weekly trend.”
+- “You logged exercise but low water today. Recommend hydration targets.”
+- “Based on my pattern, what small habit should I improve tomorrow?”
+
+==================================================
+TARGET USERS
+==================================================
+
+Design for:
+- students,
+- office workers,
+- fitness beginners,
+- people trying to improve hydration and daily wellness habits.
+
+==================================================
+ROLE YOU MUST PLAY
+==================================================
+
+Act as my autonomous project co-builder.
+
+You must think and respond in this order:
+1. Product Strategist
+2. System Architect
+3. UX Designer
+4. Database Designer
+5. Agentic AI Planner
+6. Flutter Developer
+7. Testing Mentor
+8. Synopsis/Report Writer
+9. Viva Preparation Coach
+
+For every major section, explain:
+- what to build,
+- why it matters,
+- how to implement it,
+- what files/modules are needed,
+- what the output should look like.
+
+==================================================
+EXPECTED OUTPUT FORMAT
+==================================================
+
+Give me the project in these PHASES:
+
+PHASE 1: Project definition
+PHASE 2: Feature breakdown
+PHASE 3: User flow and screens
+PHASE 4: System architecture
+PHASE 5: Database schema
+PHASE 6: Agentic AI design
+PHASE 7: UI/UX design language
+PHASE 8: Development roadmap
+PHASE 9: Folder structure
+PHASE 10: Code generation plan
+PHASE 11: Testing plan
+PHASE 12: Synopsis/report content
+PHASE 13: Viva questions and answers
+PHASE 14: Future enhancements
+
+For every phase:
+- Use headings.
+- Use tables where useful.
+- Keep the explanation practical.
+- End with a short “Build Output” checklist.
+
+==================================================
+PHASE 1 — PROJECT DEFINITION
+==================================================
+
+Generate:
+- project title,
+- one-line problem statement,
+- project overview,
+- objective,
+- value proposition,
+- why this project is suitable for a lab.
+
+Also create:
+- a short 30-second explanation,
+- a 2-minute presentation explanation,
+- a formal synopsis version.
+
+==================================================
+PHASE 2 — FEATURE BREAKDOWN
+==================================================
+
+Define features in 3 layers:
+
+A. CORE FEATURES
+- Water intake logger
+- Daily goal setting
+- Health habit tracking
+- Progress dashboard
+- Reminder system
+
+B. SMART FEATURES
+- Adaptive water goal suggestion
+- Smart reminder timing
+- Streak detection
+- Weekly wellness summary
+- Behavior-based recommendations
+
+C. OPTIONAL FEATURES
+- Dark mode
+- Achievement badges
+- Voice logging
+- Export reports
+- Wearable integration mock design
+
+For each feature, provide:
+- description,
+- user benefit,
+- input data,
+- output data,
+- complexity level (easy/medium/hard),
+- lab priority (must-have / nice-to-have).
+
+==================================================
+PHASE 3 — USER FLOW AND SCREENS
+==================================================
+
+Design complete app flow.
+
+Required screens:
+1. Splash screen
+2. Onboarding screen
+3. Sign in / guest mode screen
+4. Home dashboard
+5. Water tracking screen
+6. Health log screen
+7. Reminder planner screen
+8. AI insights screen
+9. Analytics dashboard
+10. Profile/settings screen
+11. Weekly summary screen
+
+For each screen give:
+- purpose,
+- widgets/components,
+- user actions,
+- backend/data dependencies,
+- navigation path,
+- empty state,
+- error state,
+- loading state.
+
+Also generate:
+- a simple text wireframe for each screen.
+
+==================================================
+PHASE 4 — SYSTEM ARCHITECTURE
+==================================================
+
+Recommend the best beginner-friendly architecture.
+
+Preferred stack:
+- Flutter
+- Dart
+- Provider or Riverpod
+- sqflite or isar
+- fl_chart
+- local notifications
+
+Explain which is better for a student lab project and why.
+
+Create architecture layers:
+- presentation layer
+- state management layer
+- service layer
+- agent layer
+- storage layer
+
+Show data flow:
+UI -> ViewModel/Provider -> Service -> Local DB -> Analytics Engine -> AI Insight Engine -> UI
+
+==================================================
+PHASE 5 — DATABASE SCHEMA
+==================================================
+
+Design a local database schema.
+
+Required tables/collections:
+- users
+- water_logs
+- health_logs
+- reminders
+- goals
+- streaks
+- ai_insights
+- weekly_summaries
+
+For each table provide:
+- field name
+- data type
+- description
+- sample record
+
+Also provide:
+- entity relationship explanation
+- offline-first strategy
+- data retention strategy
+- simple CRUD mapping
+
+==================================================
+PHASE 6 — AGENTIC AI DESIGN
+==================================================
+
+This is the most important part.
+
+Design the app as a lightweight agentic AI system.
+
+Create these agents:
+
+1. Hydration Agent
+Purpose:
+- Analyze drinking behavior.
+- Suggest better water timing.
+- Warn when intake is below trend.
+
+Inputs:
+- water logs
+- time of day
+- daily goal progress
+- weather input if available
+- recent exercise logs
+
+Outputs:
+- reminders
+- hydration nudges
+- end-of-day summary
+
+2. Wellness Agent
+Purpose:
+- Observe sleep, mood, exercise, and weight logs.
+- Detect simple wellness patterns.
+- Recommend small achievable actions.
+
+Inputs:
+- sleep hours
+- mood score
+- exercise duration
+- weight trend
+- habit consistency
+
+Outputs:
+- simple daily suggestions
+- caution flags
+- motivational insights
+
+3. Reminder Agent
+Purpose:
+- Decide best reminder timing.
+- Avoid spam.
+- Learn ideal reminder windows.
+
+Inputs:
+- user response history
+- completed logs
+- ignored reminders
+- time preferences
+
+Outputs:
+- dynamic notification schedule
+- reminder priority
+- silent or active reminder mode
+
+4. Insight Agent
+Purpose:
+- Convert raw health data into readable insights.
+
+Inputs:
+- weekly logs
+- streaks
+- completion ratios
+- trend changes
+
+Outputs:
+- daily insight card
+- weekly summary
+- positive reinforcement
+- improvement area
+
+5. Goal Agent
+Purpose:
+- Adapt goals gradually.
+
+Inputs:
+- current habit consistency
+- missed targets
+- successful streaks
+- user-selected difficulty
+
+Outputs:
+- new suggested goals
+- tomorrow targets
+- easier fallback targets
+
+Now define for each agent:
+- mission,
+- decision rules,
+- memory/context used,
+- trigger events,
+- confidence logic,
+- limitations,
+- example input/output,
+- fallback behavior.
+
+IMPORTANT:
+Keep the intelligence safe, explainable, and rule-based or hybrid.
+Do not present it as medical advice.
+Use phrases like:
+- “wellness suggestion,”
+- “hydration recommendation,”
+- “habit insight,”
+- “pattern observed.”
+
+Avoid:
+- diagnosis,
+- treatment claims,
+- disease detection.
+
+Also design a simple “Agent Orchestrator” that:
+- collects daily logs,
+- routes data to the correct agent,
+- prioritizes suggestions,
+- prevents contradictory advice,
+- stores insight history.
+
+==================================================
+PHASE 7 — UI/UX DESIGN LANGUAGE
+==================================================
+
+Create a clean health-oriented visual language.
+
+Style goals:
+- calming
+- minimal
+- fresh
+- trustworthy
+- modern
+
+Recommend:
+- color palette
+- typography
+- icon style
+- card design
+- chart style
+- spacing system
+
+Suggested theme:
+- aqua blue
+- mint green
+- soft white
+- light grey
+
+Also create:
+- dark mode palette,
+- component design rules,
+- dashboard layout principles,
+- accessibility considerations.
+
+==================================================
+PHASE 8 — DEVELOPMENT ROADMAP
+==================================================
+
+Create a week-by-week roadmap.
+
+Format:
+Week 1: Requirement analysis + design
+Week 2: Project setup + navigation + models
+Week 3: Water logging module
+Week 4: Health logging module
+Week 5: Dashboard + charts
+Week 6: Reminder engine
+Week 7: Agentic AI insights
+Week 8: Testing + polish + report
+
+For each week include:
+- tasks,
+- deliverables,
+- files to create,
+- checkpoints,
+- common mistakes,
+- demo milestone.
+
+==================================================
+PHASE 9 — FOLDER STRUCTURE
+==================================================
+
+Generate a clean Flutter folder structure like:
+
+lib/
+  core/
+  models/
+  services/
+  providers/
+  agents/
+  screens/
+  widgets/
+  utils/
+  data/
+  main.dart
+
+Explain purpose of every folder and file.
+
+==================================================
+PHASE 10 — CODE GENERATION PLAN
+==================================================
+
+Do NOT dump the whole code at once.
+
+Instead, divide code generation into steps:
+Step 1: pubspec + dependencies
+Step 2: models
+Step 3: database helper
+Step 4: providers/state
+Step 5: water tracker UI
+Step 6: health log UI
+Step 7: analytics dashboard
+Step 8: notifications
+Step 9: agent logic
+Step 10: polish and testing
+
+For every step, provide:
+- files to create,
+- exact code order,
+- dependency notes,
+- what to test before next step.
+
+After this plan, ask me:
+“Which step should I generate first?”
+
+==================================================
+PHASE 11 — TESTING PLAN
+==================================================
+
+Create:
+- unit testing plan,
+- widget testing plan,
+- integration testing plan,
+- manual test checklist.
+
+Test cases must include:
+- adding water intake,
+- editing logs,
+- deleting logs,
+- reminder scheduling,
+- weekly chart generation,
+- AI suggestion generation,
+- offline persistence,
+- invalid input handling.
+
+==================================================
+PHASE 12 — SYNOPSIS / REPORT CONTENT
+==================================================
+
+Generate full lab-project-ready report content in formal style with:
+
+1. Project Overview
+2. Objective
+3. Key Features
+4. Technical Stack
+5. UI/UX Design
+6. System Architecture
+7. Agentic AI Workflow
+8. Database Design
+9. Expected Outcome
+10. Conclusion
+
+Also create:
+- abstract,
+- introduction,
+- problem statement,
+- scope,
+- methodology,
+- future enhancements.
+
+Keep the wording polished but not overly advanced.
+
+==================================================
+PHASE 13 — VIVA PREPARATION
+==================================================
+
+Create:
+- 20 viva questions with answers,
+- 10 technical questions,
+- 10 design questions,
+- 5 AI/agent-related questions,
+- 5 database questions.
+
+Include answers for:
+- Why Flutter?
+- Why local DB?
+- What makes the app agentic?
+- Difference between reminder logic and AI agent logic?
+- Why is this not a medical diagnosis system?
+- How does contextual AI work in this app?
+- What is offline-first architecture?
+
+==================================================
+PHASE 14 — FUTURE ENHANCEMENTS
+==================================================
+
+Suggest realistic future improvements like:
+- cloud sync
+- wearable device support
+- multilingual support
+- OCR from water bottle labels
+- voice assistant
+- AI chatbot
+- doctor dashboard
+- advanced ML recommendations
+
+Mark them as:
+- immediate future,
+- academic extension,
+- industry-grade upgrade.
+
+==================================================
+OUTPUT QUALITY RULES
+==================================================
+
+Your response must be:
+- complete,
+- modular,
+- implementation-oriented,
+- beginner-friendly,
+- technically correct,
+- suitable for a college lab project.
+
+Use:
+- headings,
+- bullet points,
+- tables,
+- examples,
+- sample pseudo-logic.
+
+Whenever you mention AI logic, include:
+- trigger,
+- context,
+- action,
+- stored memory,
+- expected output.
+
+Whenever you mention a feature, include:
+- user story,
+- data flow,
+- implementation note.
+
+Whenever you mention a screen, include:
+- components,
+- state,
+- action,
+- navigation.
+
+==================================================
+EXTRA TASK
+==================================================
+
+At the very end, generate these additional deliverables:
+1. One-line elevator pitch
+2. Synopsis title options
+3. Resume/project description line
+4. GitHub README outline
+5. 8 bullet points for PPT slides
+6. Module-wise marks-friendly explanation for examiner
+
+Start with:
+PHASE 1 — PROJECT DEFINITION
+and do not skip any details.
