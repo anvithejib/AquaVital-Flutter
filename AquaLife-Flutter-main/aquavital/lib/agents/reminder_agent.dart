@@ -1,6 +1,6 @@
-import 'package:flutter/material.dart';
 import '../models/reminder_model.dart';
 import '../models/ai_insight_model.dart';
+import '../models/time_of_day.dart';
 
 /// Reminder Agent - Decides best reminder timing and learns from behavior
 class ReminderAgent {
