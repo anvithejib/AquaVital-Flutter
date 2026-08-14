@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'time_of_day.dart';
 
 /// Reminder model for scheduling notifications
 class ReminderModel {
