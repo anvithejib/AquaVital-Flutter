@@ -1,0 +1,3 @@
+## 2024-05-18 - Confirmation Dialog for Deletions
+**Learning:** Swipe-to-delete gestures on mobile interfaces like the `Dismissible` widget in Flutter are extremely prone to accidental triggers. In health and habit tracking apps, losing data without warning can cause frustration. Integrating a confirmation prompt before proceeding with the destructive action improves confidence in the app interface.
+**Action:** Always intercept swipe-to-delete or quick destructive actions with a simple confirmation dialog to protect against accidental user errors.
