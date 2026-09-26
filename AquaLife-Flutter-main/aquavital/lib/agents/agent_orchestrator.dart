@@ -1,9 +1,6 @@
 import '../models/water_log_model.dart';
 import '../models/health_log_model.dart';
 import '../models/ai_insight_model.dart';
-import '../models/streak_model.dart';
-import '../models/reminder_model.dart';
-import '../models/goal_model.dart';
 import '../services/database_helper.dart';
 import 'hydration_agent.dart';
 import 'wellness_agent.dart';
@@ -45,7 +42,6 @@ class AgentOrchestrator {
 
     // Get last 7 days data
     final weekAgo = now.subtract(const Duration(days: 7));
-    final weekWaterLogs = await _db.getWaterLogsByRange(userId, weekAgo, now);
     final weekHealthLogs = await _db.getHealthLogsByRange(userId, weekAgo, now);
 
     // 1. Hydration Analysis
